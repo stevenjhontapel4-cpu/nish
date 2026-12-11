@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CELTECH College | Smart Scheduling</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard" aria-label="CELTECH College home">
+      <span class="brand-mark">◉</span>
+      <span>
+        <strong>CELTECH College</strong>
+        <small>AI-Assisted Classroom Scheduling<br />and Conflict Detection System</small>
+      </span>
+    </a>
+    <nav id="navigation" aria-label="Main navigation"></nav>
+    <div class="sidebar-note">Smarter Scheduling.<br />Better Learning.<br /><strong>CELTECH College</strong></div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <label class="global-search">
+        <span>⌕</span>
+        <input id="globalSearch" placeholder="Search subjects, faculty, rooms, or sections…" />
+      </label>
+      <button class="icon-button" title="Notifications" aria-label="Notifications">♧<i></i></button>
+      <div class="user">
+        <span class="avatar">J</span>
+        <span><strong>John Emmanuel Valim</strong><small>Administrator</small></span>
+      </div>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+    </header>
+    <section id="view" class="view" aria-live="polite"></section>
+  </main>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
